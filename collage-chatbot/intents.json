@@ -1,0 +1,69 @@
+{
+    "intents": [
+        {
+            "tag": "exam_schedule",
+            "patterns": [
+                "When is the next exam?",
+                "Exam date?",
+                "Internal exam date?"
+            ],
+            "responses": [
+                "The next internal exam is on September 20, 2025."
+            ]
+        },
+        {
+            "tag": "hod_info",
+            "patterns": [
+                "Who is the HOD of CSE?",
+                "CSE HOD?",
+                "Head of CSE department?"
+            ],
+            "responses": [
+                "Dr. Anil Kumar is the current HOD of the CSE department."
+            ]
+        },
+        {
+            "tag": "wifi_password",
+            "patterns": [
+                "What is the WiFi password?",
+                "College WiFi password?",
+                "Internet password?"
+            ],
+            "responses": [
+                "The WiFi password is CSE@12345."
+            ]
+        },
+        {
+            "tag": "library_timing",
+            "patterns": [
+                "When does the library open?",
+                "Library timing?",
+                "Library hours?"
+            ],
+            "responses": [
+                "The library is open from 9 AM to 5 PM on weekdays."
+            ]
+        },
+        {
+            "tag": "canteen_menu",
+            "patterns": [
+                "What is available in canteen?",
+                "Canteen menu?",
+                "Lunch items?"
+            ],
+            "responses": [
+                "Today's canteen special is Masala Dosa and Paneer Biryani!"
+            ]
+        },
+        {
+            "tag": "authors",
+            "patterns": [
+                "Creator of this website?",
+                "Authors of this website?"
+            ],
+            "responses": [
+                "Ranjith kavitha  , Hemanth , Sai Vikas , Praveen Shravani"
+            ]
+        }
+    ]
+}
